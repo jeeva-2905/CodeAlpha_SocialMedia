@@ -1,0 +1,312 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4f8;
+    color: #222;
+}
+
+header {
+    background: #5636c9;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+button {
+    border: none;
+    background: #5636c9;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #3e25a2;
+}
+
+nav button {
+    background: white;
+    color: #5636c9;
+}
+
+main {
+    width: 90%;
+    max-width: 750px;
+    margin: 35px auto;
+}
+
+.auth-container {
+    background: white;
+    max-width: 420px;
+    margin: 70px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #00000012;
+    text-align: center;
+}
+
+.auth-container h2 {
+    margin-bottom: 12px;
+}
+
+.auth-container p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.auth-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.auth-tabs button {
+    flex: 1;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    font-family: Arial, sans-serif;
+}
+
+input:focus, textarea:focus {
+    border-color: #5636c9;
+}
+
+.auth-container form button {
+    width: 100%;
+}
+
+.welcome {
+    margin-bottom: 22px;
+}
+
+.welcome p {
+    color: #777;
+    margin-top: 7px;
+}
+
+.post-box, .post-card, .profile-card, .user-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 12px #0000000c;
+}
+
+.post-box textarea {
+    min-height: 100px;
+    resize: vertical;
+    margin-bottom: 12px;
+}
+
+.post-card h3 {
+    color: #5636c9;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.post-card .date {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.post-card .content {
+    line-height: 1.6;
+    margin-bottom: 16px;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.post-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.post-actions button {
+    background: #eeeafc;
+    color: #5636c9;
+}
+
+.post-actions button:hover,
+.post-actions button.active {
+    background: #5636c9;
+    color: white;
+}
+
+.comments {
+    border-top: 1px solid #eee;
+    padding-top: 14px;
+}
+
+.comments h4 {
+    margin-bottom: 10px;
+}
+
+.comment {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.comment strong {
+    color: #5636c9;
+}
+
+.comment-form {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.comment-form input {
+    flex: 1;
+    min-width: 0;
+}
+
+.comment-form button {
+    padding: 10px;
+}
+
+.profile-card {
+    text-align: center;
+}
+
+.avatar {
+    font-size: 55px;
+    margin-bottom: 12px;
+}
+
+.profile-card h2 {
+    margin-bottom: 10px;
+}
+
+.profile-card p {
+    color: #666;
+    margin-bottom: 18px;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.profile-card textarea {
+    min-height: 80px;
+    margin-bottom: 12px;
+}
+
+.user-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.user-card h3 {
+    color: #5636c9;
+    cursor: pointer;
+}
+
+.user-card p {
+    color: #777;
+    margin-top: 5px;
+}
+
+#message {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #222;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    display: none;
+    z-index: 10;
+    max-width: 90%;
+}
+
+.empty {
+    text-align: center;
+    padding: 30px;
+    color: #888;
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav button {
+        flex: 1;
+        padding: 10px 5px;
+    }
+
+    main {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .auth-container {
+        margin: 35px auto;
+        padding: 22px;
+    }
+
+    .post-card, .post-box, .profile-card {
+        padding: 15px;
+    }
+
+    .stats {
+        gap: 12px;
+        font-size: 14px;
+    }
+}
